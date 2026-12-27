@@ -1,0 +1,8 @@
+dist/
+output/
+runtime/win64/xampp/
+runtime/win32/xampp/
+runtime/win64/*.zip
+runtime/win32/*.zip
+*.exe
+!assets/easystock.ico
